@@ -15,7 +15,7 @@ type Message struct {
 
 // Handler untuk endpoint "/"
 func homeHandler(w http.ResponseWriter, r *http.Request) {
-	response := Message{Status: "success", Message: "Hello bro, Go API is running"}
+	response := Message{Status: "success", Message: "Hello bro, Go API is running nih"}
 	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(response)
 }

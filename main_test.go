@@ -28,7 +28,7 @@ func TestHomeHandler(t *testing.T) {
 		t.Fatal("failed to decode response:", err)
 	}
 
-	expected := "Hello bro, Go API is running"
+	expected := "Hello bro, Go API is running nih"
 	if msg.Message != expected {
 		t.Errorf("expected message %q, got %q", expected, msg.Message)
 	}
